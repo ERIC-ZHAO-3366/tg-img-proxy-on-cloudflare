@@ -1,0 +1,12 @@
+{
+  "name": "tg-img-bed",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "dev": "npx wrangler pages dev dist --compatibility-date=2024-01-01"
+  },
+  "devDependencies": {
+    "wrangler": "^4.112.0"
+  }
+}

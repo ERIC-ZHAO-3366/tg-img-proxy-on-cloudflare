@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TeleGraph - 图床</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <h1>TeleGraph</h1>
+      <div class="search-box">
+        <input type="text" id="search" placeholder="搜索图片描述...">
+      </div>
+    </div>
+  </header>
+  <main id="gallery" class="gallery">
+    <div class="loading">加载中...</div>
+  </main>
+  <div id="lightbox" class="lightbox">
+    <div class="lightbox-backdrop"></div>
+    <div class="lightbox-body">
+      <img id="lb-img" src="" alt="">
+      <div class="lightbox-bar">
+        <span id="lb-caption" class="lb-caption"></span>
+        <div class="lb-actions">
+          <button id="btn-copy-md" class="lb-btn" title="复制 Markdown">MD</button>
+          <button id="btn-copy-url" class="lb-btn" title="复制链接">URL</button>
+          <button id="btn-open" class="lb-btn" title="新标签打开">&#x2197;</button>
+        </div>
+      </div>
+    </div>
+    <button id="lb-close" class="lb-close">&times;</button>
+  </div>
+  <footer>
+    <p>Powered by Telegram &amp; Cloudflare Pages</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
